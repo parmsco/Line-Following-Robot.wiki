@@ -26,8 +26,3 @@ Allows the team to know what is wrong and be able to fix it quickly. If the team
 
 **Robot Range**
 As the purpose of this competition is to go as far as possible for three minutes it is important to the Bow Tie Boys that their device can continue operating for the full three minutes of the competition. Dr. Gadomski is indifferent as to whether a device can continue to operate for the full three minutes, but he does care about how far the robot will go compared to the opponent since that is the objective of this competition. and opponent groups would prefer if the Bow Tie Boy’s device was not able to last the full three minutes.
-
-**Consistency **
-The ability to consistently and safely navigate the track is very important to the Bow Tie Boys. Dr. Gadomski will care if the robots are consistent because this can be a safety factor. The other groups also worry about consistency because this will affect the competition outcome. This includes the other groups hoping that the Bow Tie Boys will have a less consistent robot since it will result from them losing the competition.
-
-
